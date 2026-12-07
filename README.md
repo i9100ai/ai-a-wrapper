@@ -29,7 +29,7 @@ AI A Wrapper is an Android app that lets you talk to an AI model running on your
 ## Your choices
 - You can refuse or withdraw location permission in your phone's settings. The app still works, without nearby results.
 - You can clear the memory box and chat history at any time in the app.
-- Uninstalling the app removes all of its data from your phone.
+
 
 ## Children
 The app is not aimed at children under 13.
